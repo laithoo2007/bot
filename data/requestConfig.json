@@ -1,0 +1,58 @@
+{
+  "1375492181921497098": {
+    "panel": {
+      "title": "طلبات",
+      "description": "مياو",
+      "image": null,
+      "channelId": "1375492182580006934"
+    },
+    "requestTypes": {
+      "programming": {
+        "channelId": "1402444412759310517",
+        "roleId": "1375958316089479320",
+        "label": "طلب برمجي",
+        "emoji": "💻"
+      },
+      "products": {
+        "channelId": "1402444461190938756",
+        "roleId": "1375494894373699667",
+        "label": "طلب منتجات",
+        "emoji": "📦"
+      },
+      "design": {
+        "channelId": "1402444508796289184",
+        "roleId": "1401720067024093227",
+        "label": "طلب تصميم",
+        "emoji": "🎨"
+      }
+    }
+  },
+  "682003914358521906": {
+    "panel": {
+      "title": "test",
+      "description": "test",
+      "image": "https://imgur.com/a/PR5gXwj",
+      "channelId": "1401334737599205398"
+    },
+    "requestTypes": {
+      "products": {
+        "channelId": "1402661300915536023",
+        "roleId": "1402661474765377588",
+        "label": "طلب منتجات",
+        "emoji": "📦"
+      },
+      "design": {
+        "channelId": "1402661258775363735",
+        "roleId": "1402661391055323257",
+        "label": "طلب تصميم",
+        "emoji": "🎨"
+      },
+      "programming": {
+        "channelId": "1402661226663641099",
+        "roleId": "1402661420801462373",
+        "label": "طلب برمجة",
+        "emoji": "💻"
+      }
+    }
+  }
+}
